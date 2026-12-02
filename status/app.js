@@ -15,7 +15,7 @@
     { name: "Carmópolis de Minas - MG",        keys: ["inc238", "inc239"], link: "https://www.google.com.br/maps/place/Eletroposto+Carmópolis+de+Minas" },
     { name: "Posto Beija Flor - MG",           keys: ["inc237", "inc236"], link: "#" },
     // Segunda linha
-    { name: "ServSul (Pouso Alegre - MG)",     keys: ["pc139", "pc141"], link: "#" },
+    { name: "ServSul (Pouso Alegre - MG)",     keys: ["pc139", "pc141", "pc160", "pc159"], link: "#" },
     { name: "SRPQ",                            keys: ["SRPQ1", "SRPQ2", "SRPQ5"], link: "#" },
     { name: "Cajamar",                         keys: ["CAJAMAR01", "CAJAMAR02", "CAJAMAR03"], link: "#" },
     { name: "Louveira",                        keys: ["LOUVEIRA1", "LOUVEIRA2", "LOUVEIRA3"], link: "#" },
@@ -33,7 +33,7 @@
     { name: "Santa Rita do Sapucaí - MG",         keys: ["pc025"], link: "https://www.google.com.br/maps/place/INCHARGE+Santa+Rita" },
     { name: "Impacto Solar (Campo Belo - MG)",    keys: ["pc112"], link: "https://www.google.com.br/maps/place/Campo+Belo+MG" },
     { name: "Lumus (Pará de Minas - MG)",          keys: ["pc111", "pc134"], link: "#" },
-    { name: "Itacar (Itajubá - MG)",               keys: ["pc106", "pc128"], link: "https://www.google.com.br/maps/place/Itajubá+ITACAR" },
+    { name: "Itacar (Itajubá - MG)",               keys: ["pc106", "pc157"], link: "https://www.google.com.br/maps/place/Itajubá+ITACAR" },
     { name: "Advocacia Macedo",                    keys: ["pc149", "pc150"], link: "#" },
   ];
 
