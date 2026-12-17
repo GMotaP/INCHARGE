@@ -36,6 +36,7 @@
     { name: "Itacar (Itajubá - MG)",               keys: ["pc106", "pc157"], link: "https://www.google.com.br/maps/place/Itajubá+ITACAR" },
     { name: "Advocacia Macedo",                    keys: ["pc149", "pc150"], link: "#" },
     { name: "Eletroposto Velectrons",              keys: ["pc163", "pc164"], link: "#" },
+    { name: "Posto Crossville",                    keys: ["pc156"], link: "#" },
   ];
 
   const STATUS_LABEL = {
